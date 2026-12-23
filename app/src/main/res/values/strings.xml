@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Notes App</string>
+    <string name="tab_notes">Active Notes</string>
+    <string name="tab_trash">Trash Bin</string>
+    <string name="search_hint">Search by note name…</string>
+    <string name="add_note">New Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="note_name_label">Note Name</string>
+    <string name="note_text_label">Note Content</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="restore">Restore</string>
+    <string name="permanent_delete">Delete Permanently</string>
+    <string name="move_to_trash">Move to Trash</string>
+    <string name="storage_options">Storage Options:</string>
+    <string name="save_to_sqlite">Save to SQLite Database</string>
+    <string name="save_to_txt">Save to .txt File</string>
+    <string name="error_no_storage_selected">Please select at least one storage option (SQLite or .txt File).</string>
+
+    <!-- Dialog Titles & Warnings -->
+    <string name="duplicate_name_title">Duplicate Note Name</string>
+    <string name="duplicate_name_msg">A note named \'%1$s\' already exists. Please choose a unique name or overwrite the existing note.</string>
+    <string name="btn_change_name">Change Name</string>
+    <string name="btn_overwrite">Overwrite</string>
+
+    <string name="confirm_delete_title">Permanent Deletion Warning</string>
+    <string name="confirm_delete_msg">Are you sure you want to permanently delete \'%1$s\'? This action cannot be undone and will delete all associated data and files.</string>
+
+    <!-- Validation & Notifications -->
+    <string name="error_empty_name">Note name cannot be empty.</string>
+    <string name="error_empty_text">Note content cannot be empty.</string>
+    <string name="note_saved">Note saved successfully.</string>
+    <string name="note_trashed">Note moved to trash.</string>
+    <string name="note_restored">Note restored from trash.</string>
+    <string name="note_deleted">Note permanently deleted.</string>
+
+    <!-- Sync -->
+    <string name="action_sync">Sync Files</string>
+    <string name="sync_completed">Sync complete: %1$d files updated/merged.</string>
+    <string name="empty_notes_msg">No notes found.</string>
+    <string name="empty_trash_msg">Trash is empty.</string>
+</resources>
